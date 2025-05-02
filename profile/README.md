@@ -1,9 +1,5 @@
 <h2 align="center"> <p> SPARO Lab </p></h2>
 
-Spatial AI and Robotics Lab (SPARO Lab) focuses on two main keywords:
+We **leverage Spatial AI** to enable resilient, collaborative multi-robot autonomy in diverse real-world environments.
 
-#### Field Robotics 🤖
-- focus
-
-#### Spatial AI 🧠
-- focus
+Find our code, publications, and teaching materials in this GitHub org. Let’s connect and drive the future of real-world robot autonomy!  
