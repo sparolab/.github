@@ -74,8 +74,8 @@ def item(p, n):
     for name, t in THEMES.items():
         (BADGES / f"{repo}-{name}.svg").write_text(badge(n, p.get("venue", ""), t))
     url = f"https://github.com/{ORG}/{repo}"
-    pic = (f'<picture><source media="(prefers-color-scheme: dark)" srcset="badges/{repo}-dark.svg">'
-           f'<img src="badges/{repo}-light.svg" alt="{n} stars"></picture>')
+    pic = (f'<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sparolab/.github/main/profile/badges/{repo}-dark.svg">'
+           f'<img src="https://raw.githubusercontent.com/sparolab/.github/main/profile/badges/{repo}-light.svg" alt="{n} stars"></picture>')
     return f'<a href="{url}"><b>{p.get("label", repo)}</b></a><br><a href="{url}">{pic}</a>'
 
 
@@ -97,7 +97,7 @@ for sec in CFG["sections"]:
         width += n
     top.append(f'<th colspan="{width}">{sec["title"]}</th>')
 
-readme = f"""<p align="center"><img src="owl_wave.webp" width="88" alt="SPARO owl waving"></p>
+readme = f"""<p align="center"><img src="https://raw.githubusercontent.com/sparolab/.github/main/profile/owl_wave.webp" width="88" alt="SPARO owl waving"></p>
 <h2 align="center">SPARO Lab · Spatial AI & Robotics</h2>
 <p align="center">Robots that <b>understand space</b> 🧠 and <b>act together</b> 🤖 anywhere in the real world.<br>
 <a href="https://sparolab.github.io">🏠 Homepage</a> · <a href="https://sparolab.github.io/publications/">📄 Publications</a> · <a href="https://www.youtube.com/@sparolab/featured">▶️ YouTube</a> · <a href="https://sparolab.github.io/prospective-students/">🙋 Join us</a></p>
