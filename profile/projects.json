@@ -1,0 +1,30 @@
+{
+  "_note": "Edit this file to add or move projects. The README is regenerated daily and each column is ordered by stars. A group with 'split' fills that many columns, 4 per column.",
+  "sections": [
+    {"title": "🧠 Spatial AI", "groups": [
+      {"title": "👁️ Perception", "projects": [
+        {"repo": "MSG-Loc", "venue": "RA-L'26"},
+        {"repo": "marscalib", "venue": "IROS'25"},
+        {"repo": "Joint_ID", "venue": ""},
+        {"repo": "TRIDENT", "venue": "Sensors J.'24"}]},
+      {"title": "📦 Datasets", "projects": [
+        {"repo": "DiTer-plusplus", "label": "DiTer++", "venue": "ICRA'25"},
+        {"repo": "PoLaRIS", "venue": "ICRA'25"},
+        {"repo": "DiTer", "venue": "Sensors Lett.'24"}]}]},
+    {"title": "🤖 Robotics", "groups": [
+      {"title": "🗺️ SLAM", "split": 2, "projects": [
+        {"repo": "SOLiD", "venue": "RA-L'24"},
+        {"repo": "KISS-IMU", "venue": "ICRA'26 🏆"},
+        {"repo": "SKiD-SLAM", "venue": "T-FR'26"},
+        {"repo": "uni-mapper", "venue": "T-IV"},
+        {"repo": "sonar_context", "venue": "ICRA'23"},
+        {"repo": "ReFeree", "venue": "RA-L'24"},
+        {"repo": "Commerge", "venue": "IJRR'26"},
+        {"repo": "RadLoc", "venue": "IROS'26"}]},
+      {"title": "🧭 Exploration", "projects": [
+        {"repo": "GSAT_Traversability", "label": "GSAT", "venue": "ICRA'26"},
+        {"repo": "CUTE-Planner", "venue": "iSpaRo'25"},
+        {"repo": "CLOI-NAV", "venue": "IROS'25 WS"},
+        {"repo": "SPARO_Multi_Floor_Nav", "label": "Multi-Floor Nav", "venue": ""}]}]}
+  ]
+}
