@@ -1,4 +1,4 @@
-<p align="center"><img src="owl.webp" width="88" alt="SPARO owl"></p>
+<p align="center"><img src="owl_wave.webp" width="88" alt="SPARO owl waving"></p>
 <h2 align="center">SPARO Lab · Spatial AI & Robotics</h2>
 <p align="center">Robots that <b>understand space</b> 🧠 and <b>act together</b> 🤖 anywhere in the real world.<br>
 <a href="https://sparolab.github.io">🏠 Homepage</a> · <a href="https://sparolab.github.io/publications/">📄 Publications</a> · <a href="https://www.youtube.com/@sparolab/featured">▶️ YouTube</a> · <a href="https://sparolab.github.io/prospective-students/">🙋 Join us</a></p>
